@@ -48,7 +48,7 @@ We plot histograms of input (code) and output (docstring) token lengths to choos
 
 <div align="center">
 
-#### 🔹 *Histogram of input (code) token lengths.*
+#### 🔹 *Histogram of output (docstring) token lengths.*
 <img src="Images/2.png" alt="" width="65%"/>
 
 </div>
@@ -83,6 +83,28 @@ We also evaluate PLBART (small variant), a BART model adapted for programming la
 ### 5.2 Training Curves
 We monitor training and validation loss.  
 
+<div align="center">
+
+#### 🔹 *Training and validation loss curves for CodeT5 (lr=2e-5).*
+<img src="Images/3.png" alt="" width="65%"/>
+
+</div>
+
+<div align="center">
+
+#### 🔹 *Training and validation loss curves for CodeT5 (lr=5e-5).*
+<img src="Images/4.png" alt="" width="65%"/>
+
+</div>
+
+
+<div align="center">
+
+#### 🔹 *Training and validation loss curves for PLBART.*
+<img src="Images/5.png" alt="" width="65%"/>
+
+</div>
+
 ---
 
 ## 6. Evaluation
@@ -95,10 +117,6 @@ We monitor training and validation loss.
 ### 6.2 Quantitative Results
 When docstrings are **not removed**, BLEU ≈ 0.98 after a few epochs (leakage).  
 When docstrings are properly removed, BLEU ≈ 0.27 on the 1% subset — a realistic baseline.   
-
-### 6.3 Qualitative Examples
-We inspect generated docstrings versus references.  
- 
 
 ---
 
